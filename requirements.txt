@@ -1,0 +1,11 @@
+scanpy
+anndata
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+cell2sentence
+joblib
+requests
+beautifulsoup4
