@@ -199,12 +199,12 @@ python tun13.py
 
 ## 📄 Licencia
 
-Elige la que prefieras (MIT / Apache-2.0 / GPL-3.0).  
-Si lo vas a usar para investigación abierta, **MIT** suele ser cómoda.
+MIT  
+
 
 ---
 
 ## 📬 Contacto
 
-- Autor: Isra NV (@miramiweb)  
-- Organización: OCS-Ciberseguridad
+- Autor: José Israel Nadal Vidal  
+
